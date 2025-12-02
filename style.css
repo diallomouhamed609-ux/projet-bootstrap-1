@@ -1,0 +1,66 @@
+
+header{
+    background-image:url(restaurant-5107506_1280.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    overflow: hidden;
+    text-align: center;
+    padding-top: 200px;
+    margin-bottom: 20px;
+}
+
+.tete{
+    color:white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+
+.inf{
+    display: flex;
+    justify-content: space-around;
+    text-align:center;
+    margin-bottom: 30px;
+    height: 200px;
+}
+
+
+
+h1{
+    color:white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h2{
+    text-align:center;
+}
+
+.button{
+    background-color:orange;
+}
+.button:hover{
+    background-color:darkorange;
+}
+
+.card{
+    width:auto;
+    display: flex;
+    justify-content:space-around;
+    margin:15px 40px;
+    border: none;
+}
+
+.pcard{
+    box-shadow: 4px 4px 4px 4px r;
+}
+
+footer{
+    background-color: rgb(6, 1, 71);
+    color:white;
+    padding: 30px 50px;
+    margin-top: 20px;
+}
+.pied{
+    display:flex;
+    justify-content: space-around;
+}
